@@ -44,4 +44,4 @@ _Extra_ | Other cool icons: https://gitlab.com/kalilinux/packages/kali-themes/-/
 
 _Extra_ | Another cool gtk theme: https://gitlab.com/kalilinux/packages/kali-themes/-/tree/kali/master/share/themes (Kali-Dark )
 
-_Extra_ | Awesome fonts for Terminology and coding tasks: sudo apt install fonts-firacode
+_Extra_ | Awesome fonts for Terminology and coding tasks: sudo apt install [fonts-firacode](https://github.com/tonsky/FiraCode)
