@@ -42,6 +42,6 @@ Settings P. -> Look -> Compositor -> Composite Settings -> General and tick '**D
 
 _Extra_ | Other cool icons: https://gitlab.com/kalilinux/packages/kali-themes/-/tree/kali/master/share/icons (Flat-Remix-Blue-Dark)
 
-_Extra_ | Another cool gtk theme: https://gitlab.com/kalilinux/packages/kali-themes/-/tree/kali/master/share/themes (Kali-Dark )
+_Extra_ | Another cool gtk theme: https://gitlab.com/kalilinux/packages/kali-themes/-/tree/kali/master/share/themes (Kali-Dark)
 
 _Extra_ | Awesome fonts for Terminology and coding tasks: sudo apt install [fonts-firacode](https://github.com/tonsky/FiraCode)
