@@ -28,7 +28,7 @@ Look and feel of **Qt applications**:
 
 * Install qt5ct and qt5-style-plugins
 
-* Run Qt5 Settings then select 'gtk2' in Appearance -> Style
+* Run Qt5 Settings then select “gtk2” in Appearance -> Style
 
 * Settings Panel -> Advanced -> Environment variables: Add QT_STYLE_OVERRIDE in the first box and qt5ct in the next one
 
