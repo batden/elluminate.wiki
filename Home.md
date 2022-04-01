@@ -30,7 +30,7 @@ Look and feel of **Qt applications**:
 
 * Run Qt5 Settings then select “gtk2” in Appearance -> Style
 
-* Settings Panel -> Advanced -> Environment variables: Add _QT_STYLE_OVERRIDE_ in the first box and qt5ct in the next one
+* Settings Panel -> Advanced -> Environment variables: Add _QT_STYLE_OVERRIDE_ in the first box and _qt5ct_ in the next one
 
 Preferred **fonts**: Settings P. -> Look -> Fonts -> Fonts Settings -> Noto Sans
 
