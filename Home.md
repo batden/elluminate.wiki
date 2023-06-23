@@ -45,3 +45,6 @@ _Extra_ | Other cool icons: https://gitlab.com/kalilinux/packages/kali-themes/-/
 _Extra_ | Another cool gtk theme: https://gitlab.com/kalilinux/packages/kali-themes/-/tree/kali/master/share/themes (Kali-Dark)
 
 _Extra_ | Awesome fonts for Terminology and coding tasks: sudo apt install [fonts-firacode](https://github.com/tonsky/FiraCode)
+
+**Xephyr** can be useful for testing and debugging purposes, or simply to access Enlightenment if you're not able to do it otherwise.
+To use xephyr, open a terminal and cd to your enlightenment source folder. Two little scripts are available. Just run **./x-ui.sh** or **./xdebug.sh**.
