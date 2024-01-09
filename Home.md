@@ -20,7 +20,7 @@ Useful **edge bindings**:
 
 **Localized** (Main) Applications menu: Settings P. -> Menus -> Menu Settings -> Applications -> Lxde (Applications) or select Xfce (Applications) on Xubuntu
 
-Settings P. -> Preferences -> Elementary Config -> More -> **Rendering** -> OpenGL/OpenGL-ES and tick “Tear-free rendering (VSync)” then restart Enlightenment
+Settings P. -> Preferences -> Elementary Config -> More -> **Rendering** -> select OpenGL/OpenGL-ES then restart Enlightenment
 
 Settings P. -> Apps -> Startup Applications -> System -> and tick “Network” then launch Everything and type/select **nm-applet** to add it to the systray
 
