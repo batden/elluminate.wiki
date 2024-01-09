@@ -18,7 +18,7 @@ Useful **edge bindings**:
 
  * Add another binding (select the right vertical edge) to flip desktop right
 
-**Localized** (Main) Applications menu: Settings P. -> Menus -> Menu Settings -> Applications -> Lxde (Applications) or select Xfce (Applications) on Xubuntu
+**Localized** (Main) Applications menu: Settings P. -> Menus -> Menu Settings -> Applications -> Lxde (Applications) or select Xfce (Applications) on Xubuntu, Kf5 (Applications) on Kubuntu, then restart Enlightenment
 
 Settings P. -> Preferences -> Elementary Config -> More -> **Rendering** -> select OpenGL/OpenGL-ES then restart Enlightenment
 
