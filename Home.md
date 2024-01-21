@@ -8,7 +8,7 @@ Enlightenment's most useful **key bindings**:
 
 * Ctrl+Alt+End to restart Enlightenment
 
-Run **enlightenment_remote -help** in a terminal to display E's hidden commands.
+Run **enlightenment_remote -help** in a terminal to display E's hidden commands (enabling “DBus Extension” in Module Settings -> System is recommended).
 
 Useful **edge bindings**:
 
