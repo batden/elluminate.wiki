@@ -12,7 +12,7 @@ Run **enlightenment_remote -help** in a terminal to display E's hidden commands 
 
 Useful **edge bindings**:
 
- * Settings P. -> Input -> Edge Bindings (Settings) -> “Add” and select the left vertical edge of the miniature view, then “Apply”
+ * Settings Panel -> Input -> Edge Bindings (Settings) -> “Add” and select the left vertical edge of the miniature view, then “Apply”
 
  * Scroll down the Action pannel and click on “Flip Desktop Left”, then “Apply”
 
@@ -30,7 +30,7 @@ Look and feel of **Qt applications**:
 
 * Run Qt5 Settings then select “gtk2” in Appearance -> Style
 
-* Settings Panel -> Advanced -> Environment variables: Add _QT_STYLE_OVERRIDE_ in the first box and _qt5ct_ in the next one
+* Settings P. -> Advanced -> Environment variables: Add _QT_STYLE_OVERRIDE_ in the first box and _qt5ct_ in the next one
 
 Preferred **fonts**: Settings P. -> Look -> Fonts -> Fonts Settings -> Noto Sans
 
