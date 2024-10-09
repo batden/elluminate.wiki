@@ -31,11 +31,13 @@ Advanced users may also need to autostart additional services like:
 
 Look and feel of **Qt applications**:
 
-* Install qt5ct and qt5-style-plugins
+* Install qt5ct, qt5-style-plugins and libcanberra-gtk-module
 
 * Run Qt5 Settings then select “gtk2” in Appearance -> Style
 
 * Settings P. -> Advanced -> Environment variables: Add _QT_STYLE_OVERRIDE_ in the first box and _qt5ct_ in the next one
+
+* Settings P. -> Advanced -> Environment variables: Add _QT_QPA_PLATFORMTHEME_ in the first box and _qt5ct_ in the next one
 
 Preferred **fonts**: Settings P. -> Look -> Fonts -> Fonts Settings -> Noto Sans
 
