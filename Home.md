@@ -37,7 +37,7 @@ Look and feel of **Qt applications**:
 
 * Settings P. -> Advanced -> Environment variables: Add _QT_STYLE_OVERRIDE_ in the first box and _qt5ct_ in the next one
 
-* Settings P. -> Advanced -> Environment variables: Add _QT_QPA_PLATFORMTHEME_ in the first box and _qt5ct_ in the next one
+* Settings P. -> Advanced -> Environment variables: Also add _QT_QPA_PLATFORMTHEME_ in the first box and _qt5ct_ in the next one
 
 Preferred **fonts**: Settings P. -> Look -> Fonts -> Fonts Settings -> Noto Sans
 
