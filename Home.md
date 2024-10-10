@@ -47,10 +47,6 @@ Preferred **icons**: Settings P. -> Look -> Icons -> Papirus-Dark
 
 Settings P. -> Look -> Compositor -> Composite Settings -> General and tick “**Don't fade backlight**”
 
-_Extra_ | Other cool icons: https://gitlab.com/kalilinux/packages/kali-themes/-/tree/kali/master/share/icons (Flat-Remix-Blue-Dark)
-
-_Extra_ | Another cool gtk theme: https://gitlab.com/kalilinux/packages/kali-themes/-/tree/kali/master/share/themes (Kali-Dark)
-
 _Extra_ | Awesome fonts for Terminology and coding tasks: sudo apt install [fonts-firacode](https://github.com/tonsky/FiraCode)
 
 **Xephyr** can be useful for testing and debugging purposes, or simply to access Enlightenment if you're not able to do it otherwise.
