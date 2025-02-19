@@ -14,9 +14,9 @@ Useful **edge bindings**:
 
  * Settings Panel -> Input -> Edge Bindings (Settings) -> “Add” and select the left vertical edge of the miniature view, then “Apply”
 
- * Scroll down the Action pannel and click on “Flip Desktop Left”, then “Apply”
+ * Scroll down the Action panel and click on “Flip Desktop Left”, then “Apply”
 
- * Add another binding (select the right vertical edge) to flip desktop right
+ * Add another binding (select the right vertical edge) to flip the desktop to the right
 
 **Localized** (Main) Applications menu: Settings P. -> Menus -> Menu Settings -> Applications -> Lxde (Applications) or select Xfce (Applications) on Xubuntu, Kf5 (Applications) on Kubuntu, then restart Enlightenment
 
