@@ -50,4 +50,4 @@ Settings P. -> Look -> Compositor -> Composite Settings -> General and tick “*
 _Extra_ | Awesome fonts for Terminology and coding tasks: sudo apt install [fonts-firacode](https://github.com/tonsky/FiraCode)
 
 **Xephyr** can be useful for testing and debugging, or for accessing Enlightenment when you can't otherwise.
-To use xephyr, open a terminal and cd to your enlightenment source folder. There are two little scripts available: Just run **./x-ui.sh** or **./xdebug.sh** (whatever works for you).
+To use xephyr, open a terminal and cd to your enlightenment source folder. There are two little scripts available: Just run **./x-ui.sh** or **./xdebug.sh**, depending on which works better for you.
