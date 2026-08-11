@@ -22,8 +22,6 @@ Useful **edge bindings**:
 
 Settings P. -> Preferences -> Elementary Config -> More -> **Rendering** -> select OpenGL/OpenGL-ES then restart Enlightenment
 
-Settings P. -> Apps -> **Startup Applications** -> System -> and tick “Network” then launch Everything and type/select nm-applet to add it to the systray
-
 Advanced users may also need to autostart additional services like:
 1. Certificate and Key Storage 
 2. Secret Storage Service
